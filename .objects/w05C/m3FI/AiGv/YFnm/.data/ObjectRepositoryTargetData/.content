@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6AiW26vT5EOGN8b5T5vrMQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/reports/download" CVScreenId="7924a35a-a6ba-4c18-b8fe-3ddc8809c215" CvTextArea="350, 303, 65, 18" CvTextArgument="January" CvType="Text" DesignTimeRectangle="353, 300, 62, 25" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='January' class='text' parentid='searchForm' tag='SPAN' /&gt;" Guid="4d516af0-c432-4a9c-8bd4-4ab3b3295263" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Download Monthly Report' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c8f2f84a76b4eec206928b88d69d6ea6.png" xmlns="">0mTJekX6sB06cqHNlMrX7og</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

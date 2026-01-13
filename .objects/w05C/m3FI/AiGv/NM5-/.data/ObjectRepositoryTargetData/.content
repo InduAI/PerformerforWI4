@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="KD2PHUydUk2e7eN-2La2UQ" Reference="sEKHWkIDkkm6_u5ybQPSeg/NM5-Z3SRM0qVTVJl1QJb9A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/reports/download" CVScreenId="0c7b7b3e-6578-4b8f-86d1-68b2ad79891d" CvElementArea="1128, 231, 96, 63" CvTextArea="1163, 255, 25, 15" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="1138, 238, 81, 48" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='acme-test.uipath.com says' role='dialog' /&gt;&lt;ctrl name='OK' role='push button' /&gt;" Guid="ed1efbd9-4056-42fa-a525-1eed31e1886a" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Download Monthly Report - Google Chrome' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="5025f743698eacae893e92ad9a9f47a0.png" xmlns="">0RAmB24vmbUKErXhl1n21-g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

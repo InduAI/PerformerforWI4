@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="uSsIeoFNfkqGmDNwFLhI0A" Reference="sEKHWkIDkkm6_u5ybQPSeg/EkDltDhwN0mKbfL6rre8Bw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/reports/download" CVScreenId="ea71be4d-171b-4c3c-9c99-14691a38b6a6" CvElementArea="327, 693, 278, 45" CvType="InputBox" DesignTimeRectangle="329, 695, 275, 42" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-role='button' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' tag='BUTTON' type='button' check:innerText='May' /&gt;" Guid="409a253e-9e39-4c1e-a234-1e04f2fb6add" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Download Monthly Report' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="ea71be4d-171b-4c3c-9c99-14691a38b6a6" CvTextArea="328, 666, 58, 16" CvTextArgument="Month:" CvType="Text" DesignTimeRectangle="329, 664, 58, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Month:' tag='LABEL' check:innerText='Month:' /&gt;" Guid="616c0718-9176-435c-aea5-8c267bd791d3" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e87868960effcd31d2f25de30b683509.png" xmlns="">0OBmrz77_802sgWF5QpomxQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SelectItem</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

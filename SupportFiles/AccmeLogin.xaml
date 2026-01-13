@@ -1,0 +1,347 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="AccmeLogin" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ss="clr-namespace:System.Security;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:Object))" />
+    <x:Property Name="in_URL" Type="InArgument(x:String)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>AccmeLogin_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="AccmeLogin" sap:VirtualizedContainerService.HintSize="941.2,963.2" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="AssetUsername" />
+      <Variable x:TypeArguments="ss:SecureString" Name="AssetPassword" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NCheckState DisplayName="Check App State 'Dashboard'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="451.2,940" sap2010:WorkflowViewState.IdRef="NCheckState_1" Version="V5">
+      <uix:NCheckState.IfExists>
+        <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="449.6,233.6" sap2010:WorkflowViewState.IdRef="Sequence_7">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,169.6" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;Acme alredy login.&quot;]" />
+        </Sequence>
+      </uix:NCheckState.IfExists>
+      <uix:NCheckState.IfNotExists>
+        <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="449.6,421.6" sap2010:WorkflowViewState.IdRef="Sequence_8">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,60.8" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Login to Accme start.&quot;]">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:LogMessage>
+          <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="AccmeTest" CacheStrategy="None" DisplayName="Get Credential" sap:VirtualizedContainerService.HintSize="416,184" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[AssetPassword]" Username="[AssetUsername]">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:GetRobotCredential>
+          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,60.8" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[AssetUsername.ToString+AssetPassword.ToString]">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:LogMessage>
+          <ui:RetryScope DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="416,52" sap2010:WorkflowViewState.IdRef="RetryScope_1" LogRetriedExceptions="True" NumberOfRetries="3" RetriedExceptionsLogLevel="Error" RetryInterval="00:00:00.0050000">
+            <ui:RetryScope.ActivityBody>
+              <ActivityAction>
+                <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="449.6,116" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Chrome ACME System 1 - Log In" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="416,52" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="7f84ea5a-6344-4827-b638-256446b16e7a" Version="V2">
+                    <uix:NApplicationCard.Body>
+                      <ActivityAction x:TypeArguments="x:Object">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="484.8,1832.8" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                          <Sequence.Variables>
+                            <Variable x:TypeArguments="x:String" Name="GetTxtDashboard" />
+                          </Sequence.Variables>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Email'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="451.2,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_5" ScopeIdentifier="7f84ea5a-6344-4827-b638-256446b16e7a" Text="[AssetUsername.ToString]" Version="V5">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable BrowserURL="acme-test.uipath.com/login" CVScreenId="33d8f3e8-6131-4bda-ad49-357a3592af41" CvElementArea="342, 552, 609, 46" CvType="InputBox" DesignTimeRectangle="344, 553, 606, 43" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='email' tag='INPUT' type='email' class='form-control ' aaname='Email:' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="05ceda39-38ab-4ff4-96cb-81619ef06b6f" InformativeScreenshot="9abe88583b7ed6b844f901b6e2a3dae8.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="33d8f3e8-6131-4bda-ad49-357a3592af41" CvTextArea="342, 525, 53, 17" CvTextArgument="Email:" CvType="Text" DesignTimeRectangle="344, 522, 53, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='Email:' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Email:' /&gt;" Guid="6cdfd192-3dd7-4128-8ecc-91f496ac72f1" SearchSteps="FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                            <uix:NTypeInto.VerifyOptions>
+                              <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              </uix:VerifyExecutionTypeIntoOptions>
+                            </uix:NTypeInto.VerifyOptions>
+                          </uix:NTypeInto>
+                          <uix:NTypeInto ActivateBefore="False" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Password'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="451.2,249.6" sap2010:WorkflowViewState.IdRef="NTypeInto_6" IsPassword="True" ScopeIdentifier="7f84ea5a-6344-4827-b638-256446b16e7a" SecureText="[AssetPassword]" Version="V5">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable BrowserURL="acme-test.uipath.com/login" CVScreenId="9f1684dd-cf54-4f07-816c-ef77447db17c" CvElementArea="334, 635, 609, 44" CvType="InputBox" DesignTimeRectangle="344, 646, 606, 42" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='password' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='password' aaname='Password:' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="72376809-4454-4e80-85c5-9124c55146fe" InformativeScreenshot="f63ee3c28d8ac8fb46dc3c949e8d4b51.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="9f1684dd-cf54-4f07-816c-ef77447db17c" CvTextArea="334, 608, 90, 16" CvTextArgument="Password:" CvType="Text" DesignTimeRectangle="344, 614, 89, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Password:' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' check:innerText='Password:' /&gt;" Guid="2bda460d-9618-4679-8238-73537607e947" SearchSteps="FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                            <uix:NTypeInto.VerifyOptions>
+                              <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              </uix:VerifyExecutionTypeIntoOptions>
+                            </uix:NTypeInto.VerifyOptions>
+                          </uix:NTypeInto>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''Login''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="451.2,316" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7f84ea5a-6344-4827-b638-256446b16e7a" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="acme-test.uipath.com/login" CVScreenId="ffad147f-e094-4d10-928d-bd7730e589b6" ContentHash="rCwCGsyLhkW9ldHpU47yfw" CvElementArea="333, 748, 79, 45" CvTextArea="350, 761, 45, 21" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="336, 750, 75, 42" DesignTimeScaleFactor="1.25" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' type='submit' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='submit' class='btn btn-primary' aaname='                             Login                         ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Login' /&gt;" Guid="bd232509-0f07-4f02-8d38-65c9f0a5eb42" InformativeScreenshot="c433c2936a85fa6e596450d6889bdb0c.png" Reference="alhtmK6lok-UJQREyZ9kRA/G7SPe5uoCEKTR59aWKjxjw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                <uix:TargetAnchorable.PointOffset>
+                                  <uix:PointOffset />
+                                </uix:TargetAnchorable.PointOffset>
+                              </uix:TargetAnchorable>
+                            </uix:NClick.Target>
+                            <uix:NClick.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NClick.VerifyOptions>
+                          </uix:NClick>
+                          <uix:NGetText DisplayName="Get Text ''Dashboard''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="451.2,146.4" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="7f84ea5a-6344-4827-b638-256446b16e7a" TextString="[GetTxtDashboard]" Version="V5">
+                            <uix:NGetText.Target>
+                              <uix:TargetAnchorable BrowserURL="acme-test.uipath.com" CVScreenId="ffad147f-e094-4d10-928d-bd7730e589b6" ContentHash="EEse4vEgT06r_tZOMEKgEA" CvType="AnyWordGroup" DesignTimeRectangle="239, 286, 1425, 61" DesignTimeScaleFactor="1.25" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='page-header' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="14aaf297-1e1d-4213-8ff0-6e6a528835b1" InformativeScreenshot="b66ab935160032b4c6b5f790198dea8b.png" Reference="alhtmK6lok-UJQREyZ9kRA/UTfAF-V_EkuNajzBFBYTqA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                <uix:TargetAnchorable.PointOffset>
+                                  <uix:PointOffset />
+                                </uix:TargetAnchorable.PointOffset>
+                              </uix:TargetAnchorable>
+                            </uix:NGetText.Target>
+                          </uix:NGetText>
+                          <If Condition="[(GetTxtDashboard)&lt;&gt; &quot;&quot;]" sap:VirtualizedContainerService.HintSize="451.2,807.2" sap2010:WorkflowViewState.IdRef="If_1">
+                            <If.Then>
+                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="449.6,431.2" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,178.4" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Login is successful.&quot;]">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </ui:LogMessage>
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Work Items'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,188.8" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7f84ea5a-6344-4827-b638-256446b16e7a" Version="V5">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable BrowserURL="acme-test.uipath.com/home" CVScreenId="a1e3dc5c-7791-4d6f-b882-7d68624b1772" ContentHash="9bf6vK4jw0SlGa_hGB1y_g" CvElementArea="323, 633, 257, 63" CvTextArea="409, 652, 115, 21" CvTextArgument="Work Items" CvType="Button" DesignTimeRectangle="327, 636, 250, 57" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='*Work Items*' parentid='dashmenu' tag='BUTTON' /&gt;" Guid="0046c8db-9641-4376-af51-77fe40c053af" InformativeScreenshot="643898234758b1dcb5c65837ba58430f.png" Reference="kL284nL0Z02LphdNDGxOEQ/slQS3k0NgUWVoo_PzbdPLA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None" />
+                                  </uix:NClick.Target>
+                                </uix:NClick>
+                              </Sequence>
+                            </If.Then>
+                            <If.Else>
+                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="449.6,242.4" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,60.8" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Login is not successful.&quot;]">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </ui:LogMessage>
+                                <Throw Exception="[new BusinessRuleException(&quot;please retry again.&quot;)]" sap:VirtualizedContainerService.HintSize="416,117.6" sap2010:WorkflowViewState.IdRef="Throw_1" />
+                              </Sequence>
+                            </If.Else>
+                          </If>
+                        </Sequence>
+                      </ActivityAction>
+                    </uix:NApplicationCard.Body>
+                    <uix:NApplicationCard.OCREngine>
+                      <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                        <ActivityFunc.Argument>
+                          <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                        </ActivityFunc.Argument>
+                      </ActivityFunc>
+                    </uix:NApplicationCard.OCREngine>
+                    <uix:NApplicationCard.TargetApp>
+                      <uix:TargetApp Area="13, 13, 1921, 1021" BrowserType="Chrome" ContentHash="jcV2nUVKX0GRt6FGUcH7hQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAShSURBVFhHvdd7TFNXHAfw3wbr7NQ94hLnGImTbOJI/GeaZX9sYXMbM5mL8Q/3z2RGk4mbZhth5SVCebT1AmXjoZY9NAiCzJDoyPbHImAVevu6t71t54CWRxYqdEBFnCYE+C3nXm+53NBOsPWPb8gp9/T3yem55wGgYYZBw9wGDTP1iENqDgFoGAyljMS+0I567EIN6WegYYKhhtqGkG9GOGaJTfJJzAJCx9ecIIAp0DL8P9MueFsN3Pi+3Kv+jOwVRuyb1enPyDMKIW1Vlz9DS48dyOwYKYFSO0IxP9KTAoCIjltwT9vgDgM3DrlX/ZC9woh9szr9kGcUQtqqLj9o6THI7BgBxQkW4bgVQSsFFFvx3Wbv0VgDfnRObIkngCI5oMiKO1t9X0YLMDozv2lbras7tcVrkAIMzPirYQFpUQIg4vNxOgfCF0aEQ0Y81j16WQTozWPhAR/9sgBIrHPXKyknA2ob836rr1peSMzWn/4yQrHN+nSlk4srZQ6Svl0376bDwU6EKg7h624EHYsioMIcCA/YdXEBoCx33IUiG0K2Cbed7Q3IC4tJqHUj5JgQSmwIavuZ+wBI+uEGwpFrfNp8U+plA57RcyYosSPkmfHNxr4r8sJiNp3yzPLvtsaOz33HFUoAUNA5sieHDrzW5psKzYHTkebAIkAlZ5YAOuWFJYB58gwBrC53FskAkEMHYOzfucdEQL1jInYAhY4NATae9KCyxIZPUSwm1rmrREADNxllwGnPnAhQSkZgrd6J8K2JX4IVlIMSAU3u6ANCIyAFJNa5EQos/Ob2QrWrSAQ0RhuQFAbwEnk7CKDUjuu/XwHgWf0DA5b8CVYE+FgCWHXCYeF3rXwzbm/o65AXFpNc75nhAVp+r1c/FEC6Eq7VO91QbENQmXBHi/d3eWExiScXCq2udJY/FODt894Q4LPfhi/DNz0IWT34RlO/X15YTDzl5LdyyKaxmgkcFgEv1qwA8FbjAuCMZ/IQv5SSTSXfjL23Z16WF59H3Aq5NFmC+ddt6M7MBhGwvtq1fMB7LYsAoKxwIORahIcLrZh/7eb+cksgufnP4JacrhEVv1eUMghHruPrjX23hu7M8H0jjUBDJMCHku2YANr/nj4Mn14RzotkPmTTqKhwCu0sk3CGJEU+N2JwDj+QAhLJHCA/TZkdN1S7Cx9oBJYAwCftw3bI7EH4qlvoRHY+csAstCL5XKG24r4/RqjgHIIUAFoW4eh1fhJDKVMnApo9ywdA+8D09r1tA7+uoxy4hmIxXsdigp6bTr80eG743qxi+N4syAHvnO+/lVTjmt1s8GBqk1clAs5yETajCADY2zYA6ygHrKFYiNexkKDnIP3SIJDiYQCQVOOCzQYPpDZ5Q9vxKSYCIK3VFzqUxgrws2MiOSxgZ6tv1yMAwJPUUsfyAgvuvjhQduFGcGOVJZBSTi8ORQdSKulAis40yrcrl3jm/1LL/PMKRY/tjicTVG0NXUyEq1kZg3FaFldRDnxcyyIZpmjnCTL0GlZYO4TrIH81ExrkrkauS+T1IrpYRPxu2eW0nx8KDRPgo73/NxZZ/N2kZu9/PqMYP3lO0UYAAAAASUVORK5CYII=" InformativeScreenshot="47d298020f2f86393880935f5f3da23b.jpg" Reference="kL284nL0Z02LphdNDGxOEQ/fGY8S278DEu6cxYaCkjmig" Selector="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" Url="[in_URL]" Version="V2">
+                        <uix:TargetApp.Arguments>
+                          <InArgument x:TypeArguments="x:String" />
+                        </uix:TargetApp.Arguments>
+                        <uix:TargetApp.WorkingDirectory>
+                          <InArgument x:TypeArguments="x:String" />
+                        </uix:TargetApp.WorkingDirectory>
+                      </uix:TargetApp>
+                    </uix:NApplicationCard.TargetApp>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NApplicationCard>
+                </Sequence>
+              </ActivityAction>
+            </ui:RetryScope.ActivityBody>
+            <ui:RetryScope.Condition>
+              <ActivityFunc x:TypeArguments="x:Boolean" />
+            </ui:RetryScope.Condition>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:RetryScope>
+        </Sequence>
+      </uix:NCheckState.IfNotExists>
+      <uix:NCheckState.Target>
+        <uix:TargetAnchorable BrowserURL="acme-test.uipath.com" CVScreenId="8970ee13-cedf-4c17-ae3b-65d4fb4825cd" ContentHash="gwt7hVRXTU2AIw3NiiCBtQ" CvTextArea="238, 226, 220, 37" CvTextArgument="Dashboard" CvType="Text" DesignTimeRectangle="239, 221, 1425, 61" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" Guid="85b3b1ee-054f-4b65-8c47-142afbd265af" ImageBase64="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" InformativeScreenshot="287e945ef10af872dc494b460fc517af.png" Reference="alhtmK6lok-UJQREyZ9kRA/lIlReKr1qEuydMEuRns0ew" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="Selector, Image, CV" Version="V6" WaitForReadyArgument="Interactive" />
+      </uix:NCheckState.Target>
+    </uix:NCheckState>
+  </Sequence>
+</Activity>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="O2yr5PTdW0iAe_2rJcjHfw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/reports/download" CVScreenId="950d62b8-0601-4ba5-bf5d-c0325b7d92e2" CvElementArea="325, 693, 279, 46" CvType="InputBox" DesignTimeRectangle="343, 704, 226, 25" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='searchForm' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' tag='SPAN' type='' /&gt;" Guid="7f10058a-64e7-4c4c-9599-79fbf8cfe5ac" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Download Monthly Report' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="950d62b8-0601-4ba5-bf5d-c0325b7d92e2" CvElementArea="325, 693, 279, 46" CvType="InputBox" DesignTimeRectangle="327, 695, 275, 42" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-role='button' tag='BUTTON' type='button' class='btn dropdown-toggle bs-placeholder btn-default' aaname='---' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='---' /&gt;" Guid="40913dfe-6168-4522-b8c3-01fe783284f0" SearchSteps="FuzzySelector, CV" />
+          <Target CVScreenId="950d62b8-0601-4ba5-bf5d-c0325b7d92e2" CvTextArea="325, 666, 58, 16" CvTextArgument="Month:" CvType="Text" DesignTimeRectangle="327, 664, 58, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Month:' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Month:' /&gt;" Guid="279d4e76-c3e0-4392-8546-eee85d33de2c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="931df03006ee7de1ab6115134db0f26b.png" xmlns="">0Jo4Yqrby3Uepnn5IADhJiQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

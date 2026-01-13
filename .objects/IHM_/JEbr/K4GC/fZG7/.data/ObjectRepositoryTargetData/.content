@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="BFEVngw0mEyDraz2X7EhYQ" Reference="sEKHWkIDkkm6_u5ybQPSeg/fZG7HgrMDUiSR3glc2bgow" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/108530613" CVScreenId="560a82e3-c1c9-4eaf-84bd-c51af6b50e5b" CvType="AnyWordGroup" DesignTimeRectangle="420, 657, 86, 16" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="a6f79043-077e-461d-b8e6-7b53a352bcec" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="560a82e3-c1c9-4eaf-84bd-c51af6b50e5b" CvTextArea="363, 657, 53, 16" CvTextArgument="TaxID:" CvType="Text" DesignTimeRectangle="364, 657, 53, 20" FuzzySelectorArgument="&lt;webctrl tag='B' type='' class='' aaname='TaxID:' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='TaxID:' /&gt;" Guid="cd357f87-9fb0-453e-a995-7f21ce8dfb41" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6346c8bc11b80ffa18f79e8ecaa19b57.png" xmlns="">0VRTLu_7RD0qUOFhDKYlS8w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

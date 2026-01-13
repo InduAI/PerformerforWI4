@@ -1,0 +1,13 @@
+﻿{
+  "Name": "NavigateURL",
+  "Type": "Screen",
+  "Id": "uVMwW-lBy0K9wZMPv3wOPw",
+  "Reference": "sEKHWkIDkkm6_u5ybQPSeg/uVMwW-lBy0K9wZMPv3wOPw",
+  "ParentRef": "sEKHWkIDkkm6_u5ybQPSeg/d-Muf7eHZEmi1wlkYvahxQ",
+  "Created": "2026-01-11T13:15:40.3691792Z",
+  "Updated": "2026-01-11T13:15:40.3691792Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

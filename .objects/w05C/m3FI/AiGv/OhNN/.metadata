@@ -1,0 +1,14 @@
+﻿{
+  "Name": "January",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "OhNN6ErOxUqnJjMIswH5JA",
+  "Reference": "sEKHWkIDkkm6_u5ybQPSeg/OhNN6ErOxUqnJjMIswH5JA",
+  "ParentRef": "sEKHWkIDkkm6_u5ybQPSeg/AiGvxsXoT0CW0iQYVVKYWA",
+  "Created": "2026-01-11T15:33:21.6971274Z",
+  "Updated": "2026-01-11T15:33:21.6971274Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

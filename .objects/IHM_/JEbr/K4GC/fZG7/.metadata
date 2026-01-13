@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Vendor Information TaxI…",
+  "Type": "Element",
+  "Id": "fZG7HgrMDUiSR3glc2bgow",
+  "Reference": "sEKHWkIDkkm6_u5ybQPSeg/fZG7HgrMDUiSR3glc2bgow",
+  "ParentRef": "sEKHWkIDkkm6_u5ybQPSeg/K4GC1HTt7E2kNYOaPdxsdQ",
+  "Created": "2026-01-08T21:00:53.2725981Z",
+  "Updated": "2026-01-08T21:00:53.2725981Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

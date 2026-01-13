@@ -1,0 +1,12 @@
+﻿{
+  "Name": "NavigateURL",
+  "Type": "App",
+  "Id": "LMAcw6qSOEK_CiYLPH7tXg",
+  "Reference": "sEKHWkIDkkm6_u5ybQPSeg/LMAcw6qSOEK_CiYLPH7tXg",
+  "Created": "2026-01-11T13:15:40.3068799Z",
+  "Updated": "2026-01-11T13:15:40.3068799Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

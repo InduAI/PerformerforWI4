@@ -1,0 +1,14 @@
+﻿{
+  "Name": "&Open",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "BD6-snURz0y5P3ErojQVAA",
+  "Reference": "sEKHWkIDkkm6_u5ybQPSeg/BD6-snURz0y5P3ErojQVAA",
+  "ParentRef": "sEKHWkIDkkm6_u5ybQPSeg/7l_LLKfg2EGrWzUOAUJd7A",
+  "Created": "2026-01-12T18:04:33.4504386Z",
+  "Updated": "2026-01-12T18:04:33.4504386Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

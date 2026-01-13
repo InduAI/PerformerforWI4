@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rtxywcN8_kODOME2yXG-4w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="c104b2b0-784d-4ddc-a964-a1e9bcfe3278" CvElementArea="323, 693, 278, 45" CvType="InputBox" DesignTimeRectangle="575, 714, 10, 5" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='caret' parentid='searchForm' tag='SPAN' /&gt;" Guid="f8eb1a30-39fb-4d84-bd96-39d238ff8f40" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAA4AAAAJCAYAAAACTR1pAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAABFSURBVChTY/hPJmBAFyAW4NQ4Y8YMMMYFsGoEaTA2NgbjmTNnokuDAYZGZE0wjM1mFI3YNOGyGa4RnyZsNmM4lVhAtkYArMi6PCsTA40AAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Download Monthly Report' /&gt;" SearchSteps="Selector, Image, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4a6dd2c8b5dc290e506a17993c55acf8.png" xmlns="">04C_trH1IcU6HGV0-0bw_ug</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
